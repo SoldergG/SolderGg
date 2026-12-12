@@ -26,6 +26,11 @@
     <td><a href="https://soldergg.github.io/solarcalc">Case study</a><br><a href="https://solarcalc-livid.vercel.app">Live site</a></td>
   </tr>
   <tr>
+    <td align="center"><img src="./assets/icons/portal-pagamentos.png" width="48" alt="Portal de Pagamentos icon" /></td>
+    <td><b>Portal de Pagamentos</b> · an installable app for families. Children log what they spend, the parent gets a notice and pays in one tap, and can undo it if it was not really paid. Families are approved by hand, each one isolated from the others, with a month-in-numbers view and an iPhone Shortcut that logs payments automatically.<br><sub><code>Next.js · Supabase · Web Push</code></sub></td>
+    <td><a href="https://soldergg.github.io/portal-pagamentos">Case study</a><br><a href="https://portal-pagamentos.vercel.app">Live site</a></td>
+  </tr>
+  <tr>
     <td align="center"><img src="./assets/icons/teeup.png" width="48" alt="TeeUp icon" /></td>
     <td><b>TeeUp</b> · golf companion for Portugal. Hole-by-hole scorecards, the World Handicap System, nearby courses and rounds with friends, offline first.<br><sub><code>SwiftUI · MapKit · WeatherKit · Supabase</code></sub></td>
     <td><a href="https://soldergg.github.io/teeup">Case study</a><br><a href="https://github.com/SoldergG/TeeUp">Code</a></td>
