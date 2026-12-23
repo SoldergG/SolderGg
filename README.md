@@ -48,6 +48,28 @@
 
 <br>
 
+## Open source you can use
+
+**[App Store Assets](https://github.com/SoldergG/app-store-assets-skill)** · a Claude skill that knows Apple's exact specs for screenshots, app previews and icons, with scripts that check your files.
+
+```bash
+git clone https://github.com/SoldergG/app-store-assets-skill.git ~/.claude/skills/app-store-assets
+```
+
+**[SolderUIKit](https://github.com/SoldergG/swift-ui-components)** · toasts, skeleton loaders, ratings, badges and glass cards for SwiftUI.
+
+```swift
+.package(url: "https://github.com/SoldergG/swift-ui-components", from: "1.0.0")
+```
+
+**[SwiftUI Gallery](https://swiftui-gallery.vercel.app)** · 35+ SwiftUI components to copy and paste ([code](https://github.com/SoldergG/swiftui-gallery)).<br>
+**[Podcast Helper](https://github.com/SoldergG/podcasthelper)** · run your own remote podcast studio.<br>
+**[Parede Projetada](https://github.com/SoldergG/parede-projetada)** · turn a wall into a screen you control with a pinch in the air, on macOS.
+
+If one of these saves you time, a star helps the next person find it.
+
+<br>
+
 ## Activity
 
 <div align="center">
@@ -58,3 +80,6 @@
 
 <br>
 
+## Have an app in mind?
+
+Tell me what you want to build and who it is for: **[write to me](https://soldergg.github.io/#write)**. English, Portuguese or Spanish.

@@ -30,7 +30,7 @@ ROWS = [
     ("Prev", "Portfolio redesign · soldergg.github.io"),
     ("Stack", "Swift/SwiftUI · Kotlin/Compose · React Native"),
     ("", "Next.js · Three.js · Supabase"),
-    ("Shipped", "KebabLocator on the App Store · 36 public repos"),
+    ("Shipped", "KebabLocator · on the App Store"),
 ]
 
 STATIC = os.environ.get("STATIC") == "1"

@@ -16,7 +16,7 @@ INK, INK2, COBALT, SAND = "#F2F0EA", "#A6B0C3", "#9DB5EE", "#D9C7A7"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "'SF Mono', Menlo, Consolas, monospace"
 W, H = 860, 300
-APPS = ["lunar", "solarcalc", "teeup", "podcasthelper", "kebablocator", "groupmemo"]
+APPS = ["lunar", "solarcalc", "teeup", "podcasthelper", "kebablocator", "portal-pagamentos"]
 
 
 def icon(name):
@@ -42,7 +42,7 @@ def main():
   <g class="r d1"><text x="40" y="56" font-family="{MONO}" font-size="13" fill="{INK2}">// ios · full-stack · lisbon, pt</text></g>
   <g class="r d2"><text x="40" y="110" font-family="{SANS}" font-size="44" font-weight="500" letter-spacing="-1.4" fill="{INK}">I build apps people <tspan fill="{COBALT}">open every day.</tspan></text></g>
   <g class="r d3"><text x="40" y="150" font-family="{SANS}" font-size="17" fill="{INK2}">Lucas Salvador · native iOS in SwiftUI and full-stack web with Next.js and Supabase,</text>
-  <text x="40" y="174" font-family="{SANS}" font-size="17" fill="{INK2}">from the first sketch to the App Store.</text></g>
+  <text x="40" y="174" font-family="{SANS}" font-size="17" fill="{INK2}">from the first sketch to the App Store. Some of it is open source: take it.</text></g>
   <g class="r d4">{icons}</g>
   <g class="r d5">
     <rect x="586" y="214" width="234" height="40" rx="20" fill="{INK}"/>
