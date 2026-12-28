@@ -1,6 +1,6 @@
 {
   "username": "SoldergG",
-  "total_last_year": 717,
+  "total_last_year": 721,
   "days": [
     {
       "date": "2025-12-28",
@@ -1824,12 +1824,17 @@
     },
     {
       "date": "2026-12-27",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "level": 1,
+      "count": 3
     }
   ],
   "stats": {
-    "current_streak": 25,
+    "current_streak": 27,
     "longest_streak": 109,
     "best_day": {
       "date": "2026-09-26",
@@ -1849,7 +1854,7 @@
       "2026-09": 130,
       "2026-10": 83,
       "2026-11": 29,
-      "2026-12": 131
+      "2026-12": 135
     }
   }
 }
